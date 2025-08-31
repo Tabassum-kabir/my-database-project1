@@ -177,7 +177,7 @@ export default function EmployeesPage() {
               </th>
             </tr>
           </thead>
-          <tbody className="bg-black divide-y divide-black">
+          <tbody className="bg-white divide-y divide-black">
             {employees.map((emp) => (
               <tr key={emp.employee_id}>
                 <td className="px-6 py-4">{emp.employee_id}</td>

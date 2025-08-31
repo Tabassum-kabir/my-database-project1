@@ -108,7 +108,7 @@ export default function EmployeeLandingPage() {
       <div
         className={`fixed inset-y-0 left-0 transform ${
           sidebarOpen ? "translate-x-0" : "-translate-x-full"
-        } transition-transform duration-300 ease-in-out bg-black shadow-lg w-64 z-50`}
+        } transition-transform duration-300 ease-in-out bg-white shadow-lg w-64 z-50`}
       >
         <div className="flex justify-between items-center p-4 border-b">
           <h2 className="text-lg font-bold">Menu</h2>
@@ -177,15 +177,15 @@ export default function EmployeeLandingPage() {
         <section
           className="relative flex flex-col items-center justify-center text-center py-24 px-6"
           style={{
-            backgroundImage: "url('/images/hero-bg.jpeg')",
+            backgroundImage: "url('/images/back.jpg')",
             backgroundSize: "cover",
             backgroundPosition: "center",
           }}
         >
-          <div className="absolute inset-0 bg-black bg-opacity-40" />
+           {/*<div className="absolute inset-0 bg-black bg-opacity-40" />*/}
           <div className="relative z-10">
-            <h2 className="text-5xl font-bold text-white mb-4">Welcome, Employee!</h2>
-            <p className="text-lg text-white mb-8 max-w-2xl mx-auto">
+            <h2 className="text-5xl font-bold text-black mb-4">Welcome, Employee!</h2>
+            <p className="text-lg text-black mb-8 max-w-2xl mx-auto">
               Track orders and warehouse inventory in real-time.
             </p>
           </div>

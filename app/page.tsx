@@ -54,7 +54,7 @@ export default function HomePage() {
         initial={{ opacity: 0, y: -40 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1 }}
-        className="text-5xl font-bold mb-4 text-white"
+        className="text-5xl font-bold mb-4 text-black"
       >
         Welcome to the SCM System
       </motion.h1>
@@ -62,7 +62,7 @@ export default function HomePage() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 1.5 }}
-        className="mb-6 text-lg max-w-2xl mx-auto text-white"
+        className="mb-6 text-lg max-w-2xl mx-auto text-black"
       >
         Track suppliers, products, orders, and logistics efficiently.
       </motion.p>
@@ -82,7 +82,7 @@ export default function HomePage() {
           className="flex-1 flex justify-center items-center bg-gray-200 rounded-2xl shadow-lg h-80"
         >
         <img
-          src="/images/image1.jpeg"
+          src="/images/canva.png"
           alt="Supply Chain"
           className="rounded-2xl shadow-lg h-80 w-full object-cover"
         />

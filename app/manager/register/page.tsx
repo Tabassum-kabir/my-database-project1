@@ -76,10 +76,20 @@ export default function AuthModal() {
 
   return (
     <div className="relative h-screen w-screen">
+      {/* Background Image Container */}
+      <div
+        className="absolute inset-0 bg-cover bg-center"
+        style={{
+          backgroundImage: "url('/images/image1.jpeg')",
+        }}
+      />
+
+      {/* Black Overlay */}
+      {/*<div className="absolute inset-0 bg-black bg-opacity-40" />*/}
 
       {/* Modal Box */}
       <div className="relative flex items-center justify-center h-full">
-        <div className="bg-black p-6 rounded-2xl shadow-lg w-[90%] max-w-md">
+        <div className="bg-white p-6 rounded-2xl shadow-lg w-[90%] max-w-md">
           <h2 className="text-2xl font-bold mb-4 text-center">
             {isRegister ? "Register" : "Login"}
           </h2>

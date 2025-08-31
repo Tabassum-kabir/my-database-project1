@@ -162,7 +162,7 @@ async function fetchEmployees() {
       </div>
 
       {sidebarOpen && (
-  <div className="fixed top-0 left-0 h-full w-64 bg-black shadow-lg z-50 p-6 space-y-4">
+  <div className="fixed top-0 left-0 h-full w-64 bg-white shadow-lg z-50 p-6 space-y-4">
     <h2 className="font-bold text-lg mb-4">Menu</h2>
 
     <button
